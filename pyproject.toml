@@ -1,0 +1,15 @@
+[project]
+name = "fanqie-novel-crawler"
+version = "0.1.0"
+description = "Crawler for Fanqie Novel library metadata."
+requires-python = ">=3.8"
+dependencies = [
+    "playwright>=1.45.0",
+]
+
+[project.scripts]
+fanqie-crawler = "fanqie_crawler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fanqie_crawler*"]
